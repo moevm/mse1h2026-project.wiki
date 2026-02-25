@@ -165,8 +165,6 @@
 
 ![Use Case Diagram](https://github.com/moevm/mse1h2026-project/blob/main/docs/use-cases.png)
 
-> Если файл лежит в `docs/`, путь корректируется относительно расположения MD-файла.
-
 ---
 
 ### 5.2 Студент
