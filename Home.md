@@ -221,7 +221,7 @@
 
 ER-модель описывает структуру базы данных и связи между сущностями (курсы, пользователи, команды, проекты, заявки и т.д.).
 
-![ER Diagram](https://github.com/moevm/mse1h2026-project/blob/main/docs/er_diagram.png)
+![ER Diagram](https://github.com/moevm/mse1h2026-project/blob/reports/docs/Er-model.jpg)
 
 ### 6.2 API и OpenAPI-документация
 
